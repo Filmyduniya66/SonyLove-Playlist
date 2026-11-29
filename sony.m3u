@@ -2,37 +2,43 @@
 # name: Premium Plugx Sliv events
 # Powered by Premium Plugx
 # Source : PAGE-V2/2245 (dynamic tray discovery · v6.5/3.6.88)
-# Generated : 2026-11-28 09:12:27 IST
-# Token exp : 2026-11-28 21:12:25 IST
-# Events    : 1 total, 0 new
+# Generated : 2026-11-29 06:57:57 IST
+# Token exp : 2026-11-29 18:57:54 IST
+# Events    : 2 total, 0 new
 
-#EXTINF:-1 tvg-id="1090556990-hin" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 2 - 28 Nov 2026 [HIN]
-https://liveakmt-p-md.slivcdn.com/hls/live/2119921/cricodi_2711/HIN/std_lrl-800300010.m3u8?hdnea=exp=1795880545~acl=/*~id=ac9989f3033413e59613861759a42f55-1795837344837~hmac=1453824c16b4b5d08797337f86325f318cc17c8748075154dfb98d45f5cf0bd9
+#EXTINF:-1 tvg-id="1090557079-hin" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 3 - 29 Nov 2026 [HIN]
+https://liveakmt-p-md.slivcdn.com/hls/live/2119921/cricodi_2811/HIN/std_lrl-800300010.m3u8?hdnea=exp=1795958874~acl=/*~id=182f7939ea37da75de72f8ca4909182c-1795915674313~hmac=374ae35be13f382ba6322c1dddf5358b0fff25ead0f3b070ee285d939eb9afd0
 
-#EXTINF:-1 tvg-id="1090556990-hin-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 2 - 28 Nov 2026 [HIN DAI]
-https://dai.google.com/ssai/event/5uT8FTtEQ8CSr75Rnh7fVQ/master.m3u8
+#EXTINF:-1 tvg-id="1090557079-hin-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 3 - 29 Nov 2026 [HIN DAI]
+https://dai.google.com/ssai/event/dSaLCByHRviH63QVPouVgA/master.m3u8
 
-#EXTINF:-1 tvg-id="1090556990-tel" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 2 - 28 Nov 2026 [TEL]
-https://liveakmt-p-md.slivcdn.com/hls/live/2119941/cricodi_2711/TEL/std_lrl-800300010.m3u8?hdnea=exp=1795880545~acl=/*~id=ac9989f3033413e59613861759a42f55-1795837344837~hmac=1453824c16b4b5d08797337f86325f318cc17c8748075154dfb98d45f5cf0bd9
+#EXTINF:-1 tvg-id="1090557079-tel" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 3 - 29 Nov 2026 [TEL]
+https://liveakmt-p-md.slivcdn.com/hls/live/2119941/cricodi_2811/TEL/std_lrl-800300010.m3u8?hdnea=exp=1795958874~acl=/*~id=182f7939ea37da75de72f8ca4909182c-1795915674313~hmac=374ae35be13f382ba6322c1dddf5358b0fff25ead0f3b070ee285d939eb9afd0
 
-#EXTINF:-1 tvg-id="1090556990-tel-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 2 - 28 Nov 2026 [TEL DAI]
-https://dai.google.com/ssai/event/kgAhzBh9QA6uyrqfBa8APg/master.m3u8
+#EXTINF:-1 tvg-id="1090557079-tel-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 3 - 29 Nov 2026 [TEL DAI]
+https://dai.google.com/ssai/event/69AgMVn0SBCTixLhMXYSYg/master.m3u8
 
-#EXTINF:-1 tvg-id="1090556990-tam" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 2 - 28 Nov 2026 [TAM]
-https://liveakmt-p-md.slivcdn.com/hls/live/2119951/cricodi_2711/TAM/std_lrl-800300010.m3u8?hdnea=exp=1795880545~acl=/*~id=ac9989f3033413e59613861759a42f55-1795837344837~hmac=1453824c16b4b5d08797337f86325f318cc17c8748075154dfb98d45f5cf0bd9
+#EXTINF:-1 tvg-id="1090557079-tam" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 3 - 29 Nov 2026 [TAM]
+https://liveakmt-p-md.slivcdn.com/hls/live/2119951/cricodi_2811/TAM/std_lrl-800300010.m3u8?hdnea=exp=1795958874~acl=/*~id=182f7939ea37da75de72f8ca4909182c-1795915674313~hmac=374ae35be13f382ba6322c1dddf5358b0fff25ead0f3b070ee285d939eb9afd0
 
-#EXTINF:-1 tvg-id="1090556990-tam-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 2 - 28 Nov 2026 [TAM DAI]
-https://dai.google.com/ssai/event/-O_xBocnQ-ufGun506JvAA/master.m3u8
+#EXTINF:-1 tvg-id="1090557079-tam-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 3 - 29 Nov 2026 [TAM DAI]
+https://dai.google.com/ssai/event/eoiZASLwTsqdmYd7z6qePA/master.m3u8
 
-#EXTINF:-1 tvg-id="1090556990-kan" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 2 - 28 Nov 2026 [KAN]
-https://liveakmt-p-md.slivcdn.com/hls/live/2119782/cricodi_2711/KAN/std_lrl-800300010.m3u8?hdnea=exp=1795880545~acl=/*~id=ac9989f3033413e59613861759a42f55-1795837344837~hmac=1453824c16b4b5d08797337f86325f318cc17c8748075154dfb98d45f5cf0bd9
+#EXTINF:-1 tvg-id="1090557079-kan" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 3 - 29 Nov 2026 [KAN]
+https://liveakmt-p-md.slivcdn.com/hls/live/2119782/cricodi_2811/KAN/std_lrl-800300010.m3u8?hdnea=exp=1795958874~acl=/*~id=182f7939ea37da75de72f8ca4909182c-1795915674313~hmac=374ae35be13f382ba6322c1dddf5358b0fff25ead0f3b070ee285d939eb9afd0
 
-#EXTINF:-1 tvg-id="1090556990-kan-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 2 - 28 Nov 2026 [KAN DAI]
-https://dai.google.com/ssai/event/EoLh9waTQSaoJqJMxe-Zlw/master.m3u8
+#EXTINF:-1 tvg-id="1090557079-kan-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 3 - 29 Nov 2026 [KAN DAI]
+https://dai.google.com/ssai/event/UIOz_TESSFeaptBmSg8_dA/master.m3u8
 
-#EXTINF:-1 tvg-id="1090556990-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 2 - 28 Nov 2026 [ENG]
-https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2711/ENG/std_lrl-800300010.m3u8?hdnea=exp=1795880545~acl=/*~id=ac9989f3033413e59613861759a42f55-1795837344837~hmac=1453824c16b4b5d08797337f86325f318cc17c8748075154dfb98d45f5cf0bd9
+#EXTINF:-1 tvg-id="1090557079-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 3 - 29 Nov 2026 [ENG]
+https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2811/ENG/std_lrl-800300010.m3u8?hdnea=exp=1795958874~acl=/*~id=182f7939ea37da75de72f8ca4909182c-1795915674313~hmac=374ae35be13f382ba6322c1dddf5358b0fff25ead0f3b070ee285d939eb9afd0
 
-#EXTINF:-1 tvg-id="1090556990-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 2 - 28 Nov 2026 [ENG DAI]
-https://dai.google.com/ssai/event/V1tapABJTSOCEfSvJXTwNQ/master.m3u8
+#EXTINF:-1 tvg-id="1090557079-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 3 - 29 Nov 2026 [ENG DAI]
+https://dai.google.com/ssai/event/ny2x3upqT0C3ZqW7UEQLsQ/master.m3u8
+
+#EXTINF:-1 tvg-id="1090557104-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029986/1795622273055554_DP_World_Tour_BMW_PGA_day4_landscape_thumb.jpg" group-title="Premium Plugx Sports", BMW Australian PGA Championship - Day 4 - 29 Nov 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/std_lrl-800300010.m3u8?hdnea=exp=1795958874~acl=/*~id=182f7939ea37da75de72f8ca4909182c-1795915674313~hmac=374ae35be13f382ba6322c1dddf5358b0fff25ead0f3b070ee285d939eb9afd0
+
+#EXTINF:-1 tvg-id="1090557104-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029986/1795622273055554_DP_World_Tour_BMW_PGA_day4_landscape_thumb.jpg" group-title="Premium Plugx Sports", BMW Australian PGA Championship - Day 4 - 29 Nov 2026 [ENG DAI]
+https://dai.google.com/ssai/event/d43gjiktQfmmm2AOYpRSDA/master.m3u8
 
