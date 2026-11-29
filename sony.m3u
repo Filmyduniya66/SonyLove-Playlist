@@ -2,37 +2,37 @@
 # name: Premium Plugx Sliv events
 # Powered by Premium Plugx
 # Source : PAGE-V2/2245 (dynamic tray discovery · v6.5/3.6.88)
-# Generated : 2026-11-29 23:14:32 IST
-# Token exp : 2026-11-30 11:14:30 IST
+# Generated : 2026-11-30 04:51:19 IST
+# Token exp : 2026-11-30 16:51:16 IST
 # Events    : 1 total, 0 new
 
-#EXTINF:-1 tvg-id="1090557266-hin" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [HIN]
-https://liveakmt-p-md.slivcdn.com/hls/live/2119921/cricodi_2911/HIN/std_lrl-800300010.m3u8?hdnea=exp=1796017470~acl=/*~id=8abaa4598270d6c60e22ac1646f06a8d-1795974269536~hmac=a7fa7e1e1d6efe71e98015aa7d4feb476002b0db77176f9e1c04d702d495d41c
+#EXTINF:-1 tvg-id="1090557402-hin" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 4 - 30 Nov 2026 [HIN]
+https://liveakmt-p-md.slivcdn.com/hls/live/2119921/cricodi_2911/HIN/std_lrl-800300010.m3u8?hdnea=exp=1796037676~acl=/*~id=242e6bace526ebb3c86d87ae65a6bdf5-1795994476136~hmac=6696a55f8f515dfb3719bd67eca20c590003891a02b113d436b74b88a0f35bd6
 
-#EXTINF:-1 tvg-id="1090557266-hin-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [HIN DAI]
-https://dai.google.com/ssai/event/09tqCp6pRxGwJJETnMJ0ig/master.m3u8
+#EXTINF:-1 tvg-id="1090557402-hin-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 4 - 30 Nov 2026 [HIN DAI]
+https://dai.google.com/ssai/event/dSaLCByHRviH63QVPouVgA/master.m3u8
 
-#EXTINF:-1 tvg-id="1090557266-tel" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TEL]
-https://liveakmt-p-md.slivcdn.com/hls/live/2119941/cricodi_2911/TEL/std_lrl-800300010.m3u8?hdnea=exp=1796017470~acl=/*~id=8abaa4598270d6c60e22ac1646f06a8d-1795974269536~hmac=a7fa7e1e1d6efe71e98015aa7d4feb476002b0db77176f9e1c04d702d495d41c
+#EXTINF:-1 tvg-id="1090557402-tel" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 4 - 30 Nov 2026 [TEL]
+https://liveakmt-p-md.slivcdn.com/hls/live/2119941/cricodi_2911/TEL/std_lrl-800300010.m3u8?hdnea=exp=1796037676~acl=/*~id=242e6bace526ebb3c86d87ae65a6bdf5-1795994476136~hmac=6696a55f8f515dfb3719bd67eca20c590003891a02b113d436b74b88a0f35bd6
 
-#EXTINF:-1 tvg-id="1090557266-tel-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TEL DAI]
-https://dai.google.com/ssai/event/9Lxh2yCISsOk-GBSbMPx0w/master.m3u8
+#EXTINF:-1 tvg-id="1090557402-tel-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 4 - 30 Nov 2026 [TEL DAI]
+https://dai.google.com/ssai/event/69AgMVn0SBCTixLhMXYSYg/master.m3u8
 
-#EXTINF:-1 tvg-id="1090557266-tam" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TAM]
-https://liveakmt-p-md.slivcdn.com/hls/live/2119951/cricodi_2911/TAM/std_lrl-800300010.m3u8?hdnea=exp=1796017470~acl=/*~id=8abaa4598270d6c60e22ac1646f06a8d-1795974269536~hmac=a7fa7e1e1d6efe71e98015aa7d4feb476002b0db77176f9e1c04d702d495d41c
+#EXTINF:-1 tvg-id="1090557402-tam" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 4 - 30 Nov 2026 [TAM]
+https://liveakmt-p-md.slivcdn.com/hls/live/2119951/cricodi_2911/TAM/std_lrl-800300010.m3u8?hdnea=exp=1796037676~acl=/*~id=242e6bace526ebb3c86d87ae65a6bdf5-1795994476136~hmac=6696a55f8f515dfb3719bd67eca20c590003891a02b113d436b74b88a0f35bd6
 
-#EXTINF:-1 tvg-id="1090557266-tam-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TAM DAI]
-https://dai.google.com/ssai/event/SUnmyIb6QE-jzIy9Zp54KQ/master.m3u8
+#EXTINF:-1 tvg-id="1090557402-tam-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 4 - 30 Nov 2026 [TAM DAI]
+https://dai.google.com/ssai/event/eoiZASLwTsqdmYd7z6qePA/master.m3u8
 
-#EXTINF:-1 tvg-id="1090557266-kan" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [KAN]
-https://liveakmt-p-md.slivcdn.com/hls/live/2119782/cricodi_2911/KAN/std_lrl-800300010.m3u8?hdnea=exp=1796017470~acl=/*~id=8abaa4598270d6c60e22ac1646f06a8d-1795974269536~hmac=a7fa7e1e1d6efe71e98015aa7d4feb476002b0db77176f9e1c04d702d495d41c
+#EXTINF:-1 tvg-id="1090557402-kan" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 4 - 30 Nov 2026 [KAN]
+https://liveakmt-p-md.slivcdn.com/hls/live/2119782/cricodi_2911/KAN/std_lrl-800300010.m3u8?hdnea=exp=1796037676~acl=/*~id=242e6bace526ebb3c86d87ae65a6bdf5-1795994476136~hmac=6696a55f8f515dfb3719bd67eca20c590003891a02b113d436b74b88a0f35bd6
 
-#EXTINF:-1 tvg-id="1090557266-kan-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [KAN DAI]
-https://dai.google.com/ssai/event/zgMw2ZulRlmZGCHomPXCNg/master.m3u8
+#EXTINF:-1 tvg-id="1090557402-kan-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 4 - 30 Nov 2026 [KAN DAI]
+https://dai.google.com/ssai/event/UIOz_TESSFeaptBmSg8_dA/master.m3u8
 
-#EXTINF:-1 tvg-id="1090557266-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [ENG]
-https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2911/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796017470~acl=/*~id=8abaa4598270d6c60e22ac1646f06a8d-1795974269536~hmac=a7fa7e1e1d6efe71e98015aa7d4feb476002b0db77176f9e1c04d702d495d41c
+#EXTINF:-1 tvg-id="1090557402-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 4 - 30 Nov 2026 [ENG]
+https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2911/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796037676~acl=/*~id=242e6bace526ebb3c86d87ae65a6bdf5-1795994476136~hmac=6696a55f8f515dfb3719bd67eca20c590003891a02b113d436b74b88a0f35bd6
 
-#EXTINF:-1 tvg-id="1090557266-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [ENG DAI]
-https://dai.google.com/ssai/event/eK4mtdNpTZODjbb_S6qZcQ/master.m3u8
+#EXTINF:-1 tvg-id="1090557402-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd Test - Day 4 - 30 Nov 2026 [ENG DAI]
+https://dai.google.com/ssai/event/ny2x3upqT0C3ZqW7UEQLsQ/master.m3u8
 
