@@ -2,25 +2,37 @@
 # name: Premium Plugx Sliv events
 # Powered by Premium Plugx
 # Source : PAGE-V2/2245 (dynamic tray discovery · v6.5/3.6.88)
-# Generated : 2026-12-05 17:15:25 IST
-# Token exp : 2026-12-06 05:15:17 IST
-# Events    : 2 total, 0 new
+# Generated : 2026-12-06 01:02:27 IST
+# Token exp : 2026-12-06 13:02:25 IST
+# Events    : 1 total, 0 new
 
-#EXTINF:-1 tvg-id="1090557926-hin" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703966827934_ISL26_FC_Goa_vs_MumbaiCity_FC_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Goa vs Mumbai City FC - 5 Dec 2026 [HIN]
-https://sonydaimenew.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrl-800300010.m3u8?hdnea=exp=1796514317~acl=/*~id=ddd72038ede97ef15b05418f8ed5474c-1796471116555~hmac=40113274d650f5399477a7bc3d60b2bb16d6fdfa13c78613c4506f03fee21281
+#EXTINF:-1 tvg-id="1090558025-hin" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="Premium Plugx Sports", UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [HIN]
+https://sonydaimenew.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrl-800300010.m3u8?hdnea=exp=1796542345~acl=/*~id=d95c8939be2c5ed6ff1ec2a2ef1ee487-1796499144665~hmac=557a01edafc82300c3bfe4fa1b51509e015988d956602ecf52bd4b4ab439f120
 
-#EXTINF:-1 tvg-id="1090557926-hin-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703966827934_ISL26_FC_Goa_vs_MumbaiCity_FC_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Goa vs Mumbai City FC - 5 Dec 2026 [HIN DAI]
-https://dai.google.com/ssai/event/c20vNmsHTQa9j6_SxJGUzg/master.m3u8
+#EXTINF:-1 tvg-id="1090558025-hin-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="Premium Plugx Sports", UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [HIN DAI]
+https://dai.google.com/ssai/event/rcx_ja45R1uHNrgNN6bbOw/master.m3u8
 
-#EXTINF:-1 tvg-id="1090557926-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703966827934_ISL26_FC_Goa_vs_MumbaiCity_FC_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Goa vs Mumbai City FC - 5 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796514317~acl=/*~id=ddd72038ede97ef15b05418f8ed5474c-1796471116555~hmac=40113274d650f5399477a7bc3d60b2bb16d6fdfa13c78613c4506f03fee21281
+#EXTINF:-1 tvg-id="1090558025-tel" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="Premium Plugx Sports", UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [TEL]
+https://sonydaimenew.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrl-800300010.m3u8?hdnea=exp=1796542345~acl=/*~id=d95c8939be2c5ed6ff1ec2a2ef1ee487-1796499144665~hmac=557a01edafc82300c3bfe4fa1b51509e015988d956602ecf52bd4b4ab439f120
 
-#EXTINF:-1 tvg-id="1090557926-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703966827934_ISL26_FC_Goa_vs_MumbaiCity_FC_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Goa vs Mumbai City FC - 5 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/d0oBqiCqSkGDp4wRsUIxqA/master.m3u8
+#EXTINF:-1 tvg-id="1090558025-tel-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="Premium Plugx Sports", UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [TEL DAI]
+https://dai.google.com/ssai/event/ElBuHHaMSOGhCRM0EgM8Fw/master.m3u8
 
-#EXTINF:-1 tvg-id="1090557919-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611720506595_DP-World_27_Nedbank-Golf-Challenge_Day3_landscape_thumb.jpg" group-title="Premium Plugx Sports", Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796514317~acl=/*~id=ddd72038ede97ef15b05418f8ed5474c-1796471116555~hmac=40113274d650f5399477a7bc3d60b2bb16d6fdfa13c78613c4506f03fee21281
+#EXTINF:-1 tvg-id="1090558025-tam" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="Premium Plugx Sports", UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [TAM]
+https://sonydaimenew.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrl-800300010.m3u8?hdnea=exp=1796542345~acl=/*~id=d95c8939be2c5ed6ff1ec2a2ef1ee487-1796499144665~hmac=557a01edafc82300c3bfe4fa1b51509e015988d956602ecf52bd4b4ab439f120
 
-#EXTINF:-1 tvg-id="1090557919-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611720506595_DP-World_27_Nedbank-Golf-Challenge_Day3_landscape_thumb.jpg" group-title="Premium Plugx Sports", Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/H3hmvZbOSwehV9bLSuZoMg/master.m3u8
+#EXTINF:-1 tvg-id="1090558025-tam-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="Premium Plugx Sports", UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [TAM DAI]
+https://dai.google.com/ssai/event/TsEkcIl3QKG8ofuBX8upnQ/master.m3u8
+
+#EXTINF:-1 tvg-id="1090558025-kan" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="Premium Plugx Sports", UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [KAN]
+https://sonydaimenew.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrl-800300010.m3u8?hdnea=exp=1796542345~acl=/*~id=d95c8939be2c5ed6ff1ec2a2ef1ee487-1796499144665~hmac=557a01edafc82300c3bfe4fa1b51509e015988d956602ecf52bd4b4ab439f120
+
+#EXTINF:-1 tvg-id="1090558025-kan-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="Premium Plugx Sports", UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [KAN DAI]
+https://dai.google.com/ssai/event/XypKP_cqTZ2iMTeYNYO1oA/master.m3u8
+
+#EXTINF:-1 tvg-id="1090558025-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="Premium Plugx Sports", UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796542345~acl=/*~id=d95c8939be2c5ed6ff1ec2a2ef1ee487-1796499144665~hmac=557a01edafc82300c3bfe4fa1b51509e015988d956602ecf52bd4b4ab439f120
+
+#EXTINF:-1 tvg-id="1090558025-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg" group-title="Premium Plugx Sports", UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/jRQlKg2DQWa70jsLHUtxGA/master.m3u8
 
