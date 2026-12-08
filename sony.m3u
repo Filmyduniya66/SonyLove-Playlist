@@ -2,13 +2,13 @@
 # name: Premium Plugx Sliv events
 # Powered by Premium Plugx
 # Source : PAGE-V2/2245 (dynamic tray discovery · v6.5/3.6.88)
-# Generated : 2026-12-06 14:19:41 IST
-# Token exp : 2026-12-07 02:19:39 IST
+# Generated : 2026-12-08 21:44:08 IST
+# Token exp : 2026-12-09 09:44:06 IST
 # Events    : 1 total, 0 new
 
-#EXTINF:-1 tvg-id="1090558031-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611721532195_DP-World_27_Nedbank-Golf-Challenge_Day4_landscape_thumb.jpg" group-title="Premium Plugx Sports", Nedbank Golf Challenge - Day 4 - 6 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796590179~acl=/*~id=04a24b30cd48bb824b984f67a5d1cbdb-1796546978615~hmac=966483862bf3b434c8cbceed32f9c16c5602812bc8955ab24c0b8cca262d6193
+#EXTINF:-1 tvg-id="1090558051-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796012722659384_UYL26_MD6_Bayern_vs_SK_Slavia_Praha_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bayern Munich vs SK Slavia Praha - 8 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796789646~acl=/*~id=428f46a6d8747bec0d32975f67333794-1796746445663~hmac=2903da7a1b513791c00fdc2aff6b1b20113f3086528f256ba6e01d6537523562
 
-#EXTINF:-1 tvg-id="1090558031-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611721532195_DP-World_27_Nedbank-Golf-Challenge_Day4_landscape_thumb.jpg" group-title="Premium Plugx Sports", Nedbank Golf Challenge - Day 4 - 6 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/934pbKVOSeGwcztb05y3dg/master.m3u8
+#EXTINF:-1 tvg-id="1090558051-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796012722659384_UYL26_MD6_Bayern_vs_SK_Slavia_Praha_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bayern Munich vs SK Slavia Praha - 8 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/xq7h_HJVS7mEliIeK8sjnQ/master.m3u8
 
