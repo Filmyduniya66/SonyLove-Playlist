@@ -2,13 +2,31 @@
 # name: Premium Plugx Sliv events
 # Powered by Premium Plugx
 # Source : PAGE-V2/2245 (dynamic tray discovery · v6.5/3.6.88)
-# Generated : 2026-12-08 21:44:08 IST
-# Token exp : 2026-12-09 09:44:06 IST
-# Events    : 1 total, 0 new
+# Generated : 2026-12-09 19:16:36 IST
+# Token exp : 2026-12-10 07:16:34 IST
+# Events    : 2 total, 0 new
 
-#EXTINF:-1 tvg-id="1090558051-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796012722659384_UYL26_MD6_Bayern_vs_SK_Slavia_Praha_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bayern Munich vs SK Slavia Praha - 8 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2120300/Footlive0812/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796789646~acl=/*~id=428f46a6d8747bec0d32975f67333794-1796746445663~hmac=2903da7a1b513791c00fdc2aff6b1b20113f3086528f256ba6e01d6537523562
+#EXTINF:-1 tvg-id="1090558158-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796014647537384_UYL26_MD6_Arsenal_vs_Real_Madrid_landscape_thumb.jpg" group-title="Premium Plugx Sports", Arsenal vs Real Madrid - 9 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2022317/Footlive0912/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796867194~acl=/*~id=1e22cd1eb50d1e0e55d458e250c16a36-1796823994088~hmac=605d50d7870c0861290de0681ef56026998ae9b324a6a0a418f06c9899bc0c13
 
-#EXTINF:-1 tvg-id="1090558051-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796012722659384_UYL26_MD6_Bayern_vs_SK_Slavia_Praha_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bayern Munich vs SK Slavia Praha - 8 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/xq7h_HJVS7mEliIeK8sjnQ/master.m3u8
+#EXTINF:-1 tvg-id="1090558158-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030327/1796014647537384_UYL26_MD6_Arsenal_vs_Real_Madrid_landscape_thumb.jpg" group-title="Premium Plugx Sports", Arsenal vs Real Madrid - 9 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/rsy--EvCT7SAO0huj_sh-w/master.m3u8
+
+#EXTINF:-1 tvg-id="1090558149-hin" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [HIN]
+https://sonydaimenew.akamaized.net/hls/live/2037139/Footlive0912/HIN/std_lrl-800300010.m3u8?hdnea=exp=1796867194~acl=/*~id=1e22cd1eb50d1e0e55d458e250c16a36-1796823994088~hmac=605d50d7870c0861290de0681ef56026998ae9b324a6a0a418f06c9899bc0c13
+
+#EXTINF:-1 tvg-id="1090558149-hin-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [HIN DAI]
+https://dai.google.com/ssai/event/UJXoMCkyQAah1-NmT_BZ1A/master.m3u8
+
+#EXTINF:-1 tvg-id="1090558149-ben" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [BEN]
+https://sonydaimenew.akamaized.net/hls/live/2022322/Footlive0912/BEN/std_lrl-800300010.m3u8?hdnea=exp=1796867194~acl=/*~id=1e22cd1eb50d1e0e55d458e250c16a36-1796823994088~hmac=605d50d7870c0861290de0681ef56026998ae9b324a6a0a418f06c9899bc0c13
+
+#EXTINF:-1 tvg-id="1090558149-ben-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [BEN DAI]
+https://dai.google.com/ssai/event/nd9XoToFTtKzUMtpNzYYjg/master.m3u8
+
+#EXTINF:-1 tvg-id="1090558149-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2022320/Footlive0912/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796867194~acl=/*~id=1e22cd1eb50d1e0e55d458e250c16a36-1796823994088~hmac=605d50d7870c0861290de0681ef56026998ae9b324a6a0a418f06c9899bc0c13
+
+#EXTINF:-1 tvg-id="1090558149-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030308/1795972173061842_ISL_Mohun_Bagan_SG_vs_Bengaluru_FC_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/460RYxffQTe2XSkdIvFPDA/master.m3u8
 
