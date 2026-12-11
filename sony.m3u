@@ -2,97 +2,19 @@
 # name: Premium Plugx Sliv events
 # Powered by Premium Plugx
 # Source : PAGE-V2/2245 (dynamic tray discovery · v6.5/3.6.88)
-# Generated : 2026-12-11 01:45:32 IST
-# Token exp : 2026-12-11 13:45:29 IST
-# Events    : 15 total, 0 new
+# Generated : 2026-12-11 15:49:53 IST
+# Token exp : 2026-12-12 03:49:51 IST
+# Events    : 2 total, 0 new
 
-#EXTINF:-1 tvg-id="1090558787-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030597/1796215031932822_UEL_MD6_AC-Milan-vs-Sunderland_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", AC Milan vs Sunderland AFC - 11 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2037143/Footlive1012/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796976929~acl=/*~id=0dc7b5f1af0636dac5181945bbe688ac-1796933729013~hmac=cb239f609b6e6a917507f8b6aefa470ffb9d6eec4ddccfd803e5c54501e8a49a
+#EXTINF:-1 tvg-id="1090559025-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117675123904_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day2_landscape_thumb.jpg" group-title="Premium Plugx Sports", AfrAsia Bank Mauritius Open - Day 2 - 11 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2094587/Golf_Afr1112/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797027591~acl=/*~id=5e91dc53a9358d8a0ebee38a61d87706-1796984390675~hmac=d51205833d1ffa6585be62535a44a4b4b5e7f4aba83bfbcd8ef0b26f26ff4646
 
-#EXTINF:-1 tvg-id="1090558787-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030597/1796215031932822_UEL_MD6_AC-Milan-vs-Sunderland_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", AC Milan vs Sunderland AFC - 11 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/QgJLQiYoS6e9sjo8_wIgiw/master.m3u8
+#EXTINF:-1 tvg-id="1090559025-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117675123904_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day2_landscape_thumb.jpg" group-title="Premium Plugx Sports", AfrAsia Bank Mauritius Open - Day 2 - 11 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/8y8tw5UyQzGIJSW2KdGDQA/master.m3u8
 
-#EXTINF:-1 tvg-id="1090558791-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030597/1796226040147822_UEL_MD6_Bournemouth-vs-Viktoria-Plzen_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", AFC Bournemouth vs FC Viktoria Plzeň - 11 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2105080/Footlive1012/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796976929~acl=/*~id=0dc7b5f1af0636dac5181945bbe688ac-1796933729013~hmac=cb239f609b6e6a917507f8b6aefa470ffb9d6eec4ddccfd803e5c54501e8a49a
+#EXTINF:-1 tvg-id="1090559030-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030964/1796979105992401_AWCU19_11Dec_India_vs_Indonesia_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", India vs Indonesia - 11 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2120299/Criclive1112/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797027591~acl=/*~id=5e91dc53a9358d8a0ebee38a61d87706-1796984390675~hmac=d51205833d1ffa6585be62535a44a4b4b5e7f4aba83bfbcd8ef0b26f26ff4646
 
-#EXTINF:-1 tvg-id="1090558791-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030597/1796226040147822_UEL_MD6_Bournemouth-vs-Viktoria-Plzen_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", AFC Bournemouth vs FC Viktoria Plzeň - 11 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/Jh7uKPjJT5ew26R51u2hLg/master.m3u8
-
-#EXTINF:-1 tvg-id="1090558698-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179622209895742_UECL26_MD5_AGF_Aarhus_vs_FCTwente_landscape_thumb.jpg" group-title="Premium Plugx Sports", AGF Aarhus vs FC Twente - 11 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2120305/Footlive1012/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796976929~acl=/*~id=0dc7b5f1af0636dac5181945bbe688ac-1796933729013~hmac=cb239f609b6e6a917507f8b6aefa470ffb9d6eec4ddccfd803e5c54501e8a49a
-
-#EXTINF:-1 tvg-id="1090558698-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179622209895742_UECL26_MD5_AGF_Aarhus_vs_FCTwente_landscape_thumb.jpg" group-title="Premium Plugx Sports", AGF Aarhus vs FC Twente - 11 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/pyqEU_JRTVe77B0rFpbNSQ/master.m3u8
-
-#EXTINF:-1 tvg-id="1090558792-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030597/1796226946280822_UEL_MD6_Leverkusen-vs-Besiktas-JK_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bayer 04 Leverkusen vs Beşiktaş JK - 11 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2094590/Footlive1012/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796976929~acl=/*~id=0dc7b5f1af0636dac5181945bbe688ac-1796933729013~hmac=cb239f609b6e6a917507f8b6aefa470ffb9d6eec4ddccfd803e5c54501e8a49a
-
-#EXTINF:-1 tvg-id="1090558792-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030597/1796226946280822_UEL_MD6_Leverkusen-vs-Besiktas-JK_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bayer 04 Leverkusen vs Beşiktaş JK - 11 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/vK0Y_rQxQ2WLCyXrCKz2Bg/master.m3u8
-
-#EXTINF:-1 tvg-id="1090558689-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179621634906142_UECL26_MD5_Brighton_vs_Monaco_landscape_thumb.jpg" group-title="Premium Plugx Sports", Brighton & Hove Albion vs AS Monaco - 11 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2118865/Footlive1012/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796976929~acl=/*~id=0dc7b5f1af0636dac5181945bbe688ac-1796933729013~hmac=cb239f609b6e6a917507f8b6aefa470ffb9d6eec4ddccfd803e5c54501e8a49a
-
-#EXTINF:-1 tvg-id="1090558689-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179621634906142_UECL26_MD5_Brighton_vs_Monaco_landscape_thumb.jpg" group-title="Premium Plugx Sports", Brighton & Hove Albion vs AS Monaco - 11 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/f33XsXydSbagpJMXV4HenQ/master.m3u8
-
-#EXTINF:-1 tvg-id="1090558793-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030597/1796228773827822_UEL_MD6_FC-Salzburg-vs-AC-Sparta-Praha_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Salzburg vs AC Sparta Praha - 11 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2118672/Footlive1012/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796976929~acl=/*~id=0dc7b5f1af0636dac5181945bbe688ac-1796933729013~hmac=cb239f609b6e6a917507f8b6aefa470ffb9d6eec4ddccfd803e5c54501e8a49a
-
-#EXTINF:-1 tvg-id="1090558793-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030597/1796228773827822_UEL_MD6_FC-Salzburg-vs-AC-Sparta-Praha_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Salzburg vs AC Sparta Praha - 11 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/crsp3JRrRlSvHEUFEn4FPA/master.m3u8
-
-#EXTINF:-1 tvg-id="1090558704-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179622235000842_UECL26_MD5_FCThun_vs_KAA_Gent_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Thun vs KAA Gent - 11 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2094588/Footlive1012/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796976929~acl=/*~id=0dc7b5f1af0636dac5181945bbe688ac-1796933729013~hmac=cb239f609b6e6a917507f8b6aefa470ffb9d6eec4ddccfd803e5c54501e8a49a
-
-#EXTINF:-1 tvg-id="1090558704-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179622235000842_UECL26_MD5_FCThun_vs_KAA_Gent_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Thun vs KAA Gent - 11 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/F0uruwPCRtu1lVbb6Jib-A/master.m3u8
-
-#EXTINF:-1 tvg-id="1090558697-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179622188646142_UECL26_MD5_HNK_Hajduk_Split_vs_FCNordsjaelland_landscape_thumb.jpg" group-title="Premium Plugx Sports", HNK Hajduk Split vs FC Nordsjælland - 11 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2120302/Footlive1012/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796976929~acl=/*~id=0dc7b5f1af0636dac5181945bbe688ac-1796933729013~hmac=cb239f609b6e6a917507f8b6aefa470ffb9d6eec4ddccfd803e5c54501e8a49a
-
-#EXTINF:-1 tvg-id="1090558697-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179622188646142_UECL26_MD5_HNK_Hajduk_Split_vs_FCNordsjaelland_landscape_thumb.jpg" group-title="Premium Plugx Sports", HNK Hajduk Split vs FC Nordsjælland - 11 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/xTyrNh5rRnySHACfgNBXrw/master.m3u8
-
-#EXTINF:-1 tvg-id="1090558692-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179622038565342_UECL26_MD5_Heart_vs_Borac_landscape_thumb.jpg" group-title="Premium Plugx Sports", Heart of Midlothian FC vs FK Borac - 11 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2120308/Footlive1012/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796976929~acl=/*~id=0dc7b5f1af0636dac5181945bbe688ac-1796933729013~hmac=cb239f609b6e6a917507f8b6aefa470ffb9d6eec4ddccfd803e5c54501e8a49a
-
-#EXTINF:-1 tvg-id="1090558692-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179622038565342_UECL26_MD5_Heart_vs_Borac_landscape_thumb.jpg" group-title="Premium Plugx Sports", Heart of Midlothian FC vs FK Borac - 11 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/WJgwumb_T1WR_Qf4m5caZQ/master.m3u8
-
-#EXTINF:-1 tvg-id="1090558691-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179621797587142_UECL26_MD5_K_Sint_Truidense_VV_vs_AFC_Ajax_landscape_thumb.jpg" group-title="Premium Plugx Sports", K. Sint-Truidense VV vs AFC Ajax - 11 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2118867/Footlive1012/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796976929~acl=/*~id=0dc7b5f1af0636dac5181945bbe688ac-1796933729013~hmac=cb239f609b6e6a917507f8b6aefa470ffb9d6eec4ddccfd803e5c54501e8a49a
-
-#EXTINF:-1 tvg-id="1090558691-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179621797587142_UECL26_MD5_K_Sint_Truidense_VV_vs_AFC_Ajax_landscape_thumb.jpg" group-title="Premium Plugx Sports", K. Sint-Truidense VV vs AFC Ajax - 11 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/162wyLG_TQuGamliLvCUEw/master.m3u8
-
-#EXTINF:-1 tvg-id="1090558795-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030607/1796278613946143_UEL_MD6_KKS-Lech-Poznan-vs-Ferencvarosi-TC_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", KKS Lech Poznań vs Ferencvárosi TC - 11 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2118670/Footlive1012/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796976929~acl=/*~id=0dc7b5f1af0636dac5181945bbe688ac-1796933729013~hmac=cb239f609b6e6a917507f8b6aefa470ffb9d6eec4ddccfd803e5c54501e8a49a
-
-#EXTINF:-1 tvg-id="1090558795-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030607/1796278613946143_UEL_MD6_KKS-Lech-Poznan-vs-Ferencvarosi-TC_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", KKS Lech Poznań vs Ferencvárosi TC - 11 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/VaxG73tqSRSb7D2AZdaoaw/master.m3u8
-
-#EXTINF:-1 tvg-id="1090558796-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030607/1796279590432143_UEL_MD6_Olympique-Lyonnais-vs-R-Union-Saint-Gilloise_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Olympique Lyonnais vs R. Union Saint-Gilloise - 11 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2118668/Footlive1012/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796976929~acl=/*~id=0dc7b5f1af0636dac5181945bbe688ac-1796933729013~hmac=cb239f609b6e6a917507f8b6aefa470ffb9d6eec4ddccfd803e5c54501e8a49a
-
-#EXTINF:-1 tvg-id="1090558796-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030607/1796279590432143_UEL_MD6_Olympique-Lyonnais-vs-R-Union-Saint-Gilloise_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Olympique Lyonnais vs R. Union Saint-Gilloise - 11 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/1LtVi2VJRuCRJ6lF951eTw/master.m3u8
-
-#EXTINF:-1 tvg-id="1090558797-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030607/1796280122629143_UEL_MD6_PFC-Levski-Sofia-vs-Lillestrom-SK_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", PFC Levs.ki Sofia vs Lillestrøm SK - 11 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2118676/Footlive1012/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796976929~acl=/*~id=0dc7b5f1af0636dac5181945bbe688ac-1796933729013~hmac=cb239f609b6e6a917507f8b6aefa470ffb9d6eec4ddccfd803e5c54501e8a49a
-
-#EXTINF:-1 tvg-id="1090558797-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030607/1796280122629143_UEL_MD6_PFC-Levski-Sofia-vs-Lillestrom-SK_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", PFC Levs.ki Sofia vs Lillestrøm SK - 11 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/IMazaJQaS7yEjuOm57I2iQ/master.m3u8
-
-#EXTINF:-1 tvg-id="1090558800-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030607/1796280787882143_UEL_MD6_Real-Sociedad-vs-SCU-Torreense_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Real Sociedad vs SCU Torreense - 11 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2118673/Footlive1012/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796976929~acl=/*~id=0dc7b5f1af0636dac5181945bbe688ac-1796933729013~hmac=cb239f609b6e6a917507f8b6aefa470ffb9d6eec4ddccfd803e5c54501e8a49a
-
-#EXTINF:-1 tvg-id="1090558800-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030607/1796280787882143_UEL_MD6_Real-Sociedad-vs-SCU-Torreense_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Real Sociedad vs SCU Torreense - 11 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/O3HUZ1I6RNW5EXHfkVDFVA/master.m3u8
-
-#EXTINF:-1 tvg-id="1090558801-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030607/1796294280365143_UEL_MD6_SL-Benfica-vs-OFI-Crete-FC_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", SL Benfica vs OFI Crete FC - 11 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2005445/Footlive1012/ENG/std_lrl-800300010.m3u8?hdnea=exp=1796976929~acl=/*~id=0dc7b5f1af0636dac5181945bbe688ac-1796933729013~hmac=cb239f609b6e6a917507f8b6aefa470ffb9d6eec4ddccfd803e5c54501e8a49a
-
-#EXTINF:-1 tvg-id="1090558801-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030607/1796294280365143_UEL_MD6_SL-Benfica-vs-OFI-Crete-FC_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", SL Benfica vs OFI Crete FC - 11 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/610T6zw_RZizGMCL-IDSDQ/master.m3u8
+#EXTINF:-1 tvg-id="1090559030-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030964/1796979105992401_AWCU19_11Dec_India_vs_Indonesia_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", India vs Indonesia - 11 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/_wNibTTjRKGbTJkQbT7_mQ/master.m3u8
 
