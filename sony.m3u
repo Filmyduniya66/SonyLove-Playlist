@@ -2,13 +2,19 @@
 # name: Premium Plugx Sliv events
 # Powered by Premium Plugx
 # Source : PAGE-V2/2245 (dynamic tray discovery · v6.5/3.6.88)
-# Generated : 2026-12-12 08:59:50 IST
-# Token exp : 2026-12-12 20:59:48 IST
-# Events    : 1 total, 0 new
+# Generated : 2026-12-13 13:16:07 IST
+# Token exp : 2026-12-14 01:16:05 IST
+# Events    : 2 total, 0 new
 
-#EXTINF:-1 tvg-id="1090559047-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796797074812479_NZ-W_vs_BAN-W_2nd-T20I_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd T20I - 12 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2120301/criclive1112/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797089388~acl=/*~id=b391545c043cd2c2efa7800313868734-1797046187786~hmac=e81f5a78dd1bb27f6176bd7525482310954126e3dbbdac23b45c389b0cdb9504
+#EXTINF:-1 tvg-id="1090559204-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg" group-title="Premium Plugx Sports", AfrAsia Bank Mauritius Open - Day 4 - 13 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797191165~acl=/*~id=f8de0c836949f983dbd91c0f9bebc8e8-1797147965228~hmac=b8c29c29dbc371fd11a7985a42efeabf7e0496b816396a39febc1f5883d9e2a1
 
-#EXTINF:-1 tvg-id="1090559047-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030824/1796797074812479_NZ-W_vs_BAN-W_2nd-T20I_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd T20I - 12 Dec 2026 [ENG DAI]
+#EXTINF:-1 tvg-id="1090559204-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg" group-title="Premium Plugx Sports", AfrAsia Bank Mauritius Open - Day 4 - 13 Dec 2026 [ENG DAI]
 https://dai.google.com/ssai/event/HbYHMQi6RayDq1OFZ_-O-Q/master.m3u8
+
+#EXTINF:-1 tvg-id="1090559196-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030976/1796986346126592_AWCU19_13Dec_Indonesia_vs_Thailand_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Indonesia vs Thailand - 13 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797191165~acl=/*~id=f8de0c836949f983dbd91c0f9bebc8e8-1797147965228~hmac=b8c29c29dbc371fd11a7985a42efeabf7e0496b816396a39febc1f5883d9e2a1
+
+#EXTINF:-1 tvg-id="1090559196-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030976/1796986346126592_AWCU19_13Dec_Indonesia_vs_Thailand_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Indonesia vs Thailand - 13 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/-Z5M0tAIQSeVS0SKrUmURA/master.m3u8
 
