@@ -2,13 +2,19 @@
 # name: Premium Plugx Sliv events
 # Powered by Premium Plugx
 # Source : PAGE-V2/2245 (dynamic tray discovery · v6.5/3.6.88)
-# Generated : 2026-12-14 16:13:59 IST
-# Token exp : 2026-12-15 04:13:57 IST
+# Generated : 2026-12-16 20:17:24 IST
+# Token exp : 2026-12-17 08:17:17 IST
 # Events    : 1 total, 0 new
 
-#EXTINF:-1 tvg-id="1090559299-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030990/1796992736941902_AWCU19_14Dec_Bangladesh_vs_Nepal_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bangladesh vs Nepal - 14 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2120306/criclive1412/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797288237~acl=/*~id=2d83cc64b27a96300b095eb8db0d77eb-1797245036990~hmac=c7eb6e586b938f3bf9ecd426f6c996acb76956a8645aed07372a448d8ab488f7
+#EXTINF:-1 tvg-id="1090559515-hin" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [HIN]
+https://sonydaimenew.akamaized.net/hls/live/2120303/footlive1612/HIN/std_lrl-800300010.m3u8?hdnea=exp=1797475637~acl=/*~id=6c07c840c9df8ecd90ecedced7d816ed-1797432436827~hmac=17cbef8260935008cba1e74ac9ba26544a8131b435d9a5a5aa3b9f5cc199b6d1
 
-#EXTINF:-1 tvg-id="1090559299-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030990/1796992736941902_AWCU19_14Dec_Bangladesh_vs_Nepal_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bangladesh vs Nepal - 14 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/ny2x3upqT0C3ZqW7UEQLsQ/master.m3u8
+#EXTINF:-1 tvg-id="1090559515-hin-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [HIN DAI]
+https://dai.google.com/ssai/event/eK4mtdNpTZODjbb_S6qZcQ/master.m3u8
+
+#EXTINF:-1 tvg-id="1090559515-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2120301/footlive1612/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797475637~acl=/*~id=6c07c840c9df8ecd90ecedced7d816ed-1797432436827~hmac=17cbef8260935008cba1e74ac9ba26544a8131b435d9a5a5aa3b9f5cc199b6d1
+
+#EXTINF:-1 tvg-id="1090559515-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/hj50VlsLTma4DLiOkd84EA/master.m3u8
 
