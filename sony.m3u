@@ -2,25 +2,97 @@
 # name: Premium Plugx Sliv events
 # Powered by Premium Plugx
 # Source : PAGE-V2/2245 (dynamic tray discovery · v6.5/3.6.88)
-# Generated : 2026-12-17 20:56:16 IST
-# Token exp : 2026-12-18 08:56:13 IST
-# Events    : 1 total, 0 new
+# Generated : 2026-12-18 01:22:16 IST
+# Token exp : 2026-12-18 13:22:13 IST
+# Events    : 15 total, 0 new
 
-#EXTINF:-1 tvg-id="1090559618-hin" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bengaluru FC vs East Bengal FC - 17 Dec 2026 [HIN]
-https://sonydaimenew.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrl-800300010.m3u8?hdnea=exp=1797564373~acl=/*~id=e86747fe47260fe4a22dddc47233f665-1797521172508~hmac=70ad99eb675c822d9501ef6726d4ba91d7dd319fd30c48a2f1e5fc923f213f80
+#EXTINF:-1 tvg-id="1090559629-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796258334000956_UECL26_MD6_AFC_Ajax_vs_Getafe_CF_landscape_thumb.jpg" group-title="Premium Plugx Sports", AFC Ajax vs Getafe CF - 18 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2120303/footlive1712/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797580333~acl=/*~id=db3eff263630c7ff982abb17480e64c5-1797537133113~hmac=fd6fe832e0cecbe7c2e8a08c5765376ab5a435018ec69a84afdcc31a70ad3d83
 
-#EXTINF:-1 tvg-id="1090559618-hin-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bengaluru FC vs East Bengal FC - 17 Dec 2026 [HIN DAI]
-https://dai.google.com/ssai/event/jnpvw9goRV2lb3bMV8Z_Kw/master.m3u8
+#EXTINF:-1 tvg-id="1090559629-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796258334000956_UECL26_MD6_AFC_Ajax_vs_Getafe_CF_landscape_thumb.jpg" group-title="Premium Plugx Sports", AFC Ajax vs Getafe CF - 18 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/GdXyj0gmRmGkNncprYKFBQ/master.m3u8
 
-#EXTINF:-1 tvg-id="1090559618-ben" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bengaluru FC vs East Bengal FC - 17 Dec 2026 [BEN]
-https://sonydaimenew.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrl-800300010.m3u8?hdnea=exp=1797564373~acl=/*~id=e86747fe47260fe4a22dddc47233f665-1797521172508~hmac=70ad99eb675c822d9501ef6726d4ba91d7dd319fd30c48a2f1e5fc923f213f80
+#EXTINF:-1 tvg-id="1090559630-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796259062000956_UECL26_MD6_AS_Monaco_vs_Lincoln_Red_Imps_FC_landscape_thumb.jpg" group-title="Premium Plugx Sports", AS Monaco vs Lincoln Red Imps FC - 18 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2120304/footlive1712/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797580333~acl=/*~id=db3eff263630c7ff982abb17480e64c5-1797537133113~hmac=fd6fe832e0cecbe7c2e8a08c5765376ab5a435018ec69a84afdcc31a70ad3d83
 
-#EXTINF:-1 tvg-id="1090559618-ben-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bengaluru FC vs East Bengal FC - 17 Dec 2026 [BEN DAI]
-https://dai.google.com/ssai/event/6P0P03P2QiezxLJz8jmyyw/master.m3u8
+#EXTINF:-1 tvg-id="1090559630-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796259062000956_UECL26_MD6_AS_Monaco_vs_Lincoln_Red_Imps_FC_landscape_thumb.jpg" group-title="Premium Plugx Sports", AS Monaco vs Lincoln Red Imps FC - 18 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/9A4DX-S5TZ620VNPpLJbng/master.m3u8
 
-#EXTINF:-1 tvg-id="1090559618-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bengaluru FC vs East Bengal FC - 17 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2120299/Footlive1712/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797564373~acl=/*~id=e86747fe47260fe4a22dddc47233f665-1797521172508~hmac=70ad99eb675c822d9501ef6726d4ba91d7dd319fd30c48a2f1e5fc923f213f80
+#EXTINF:-1 tvg-id="1090559627-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796256392000956_UECL26_MD6_Atalanta_BC_vs_Mjallby_AIF_landscape_thumb.jpg" group-title="Premium Plugx Sports", Atalanta BC vs Mjällby AIF - MD 6 - 18 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2037140/footlive1712/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797580333~acl=/*~id=db3eff263630c7ff982abb17480e64c5-1797537133113~hmac=fd6fe832e0cecbe7c2e8a08c5765376ab5a435018ec69a84afdcc31a70ad3d83
 
-#EXTINF:-1 tvg-id="1090559618-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bengaluru FC vs East Bengal FC - 17 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/jRQlKg2DQWa70jsLHUtxGA/master.m3u8
+#EXTINF:-1 tvg-id="1090559627-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796256392000956_UECL26_MD6_Atalanta_BC_vs_Mjallby_AIF_landscape_thumb.jpg" group-title="Premium Plugx Sports", Atalanta BC vs Mjällby AIF - MD 6 - 18 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/JYgfXSKFR2icxLdL0STHfw/master.m3u8
+
+#EXTINF:-1 tvg-id="1090559631-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796260464000956_UECL26_MD6_FC_Midtjylland_vs_HNK_Hajduk_Split_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Midtjylland vs HNK Hajduk Split - 18 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2094589/footlive1712/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797580333~acl=/*~id=db3eff263630c7ff982abb17480e64c5-1797537133113~hmac=fd6fe832e0cecbe7c2e8a08c5765376ab5a435018ec69a84afdcc31a70ad3d83
+
+#EXTINF:-1 tvg-id="1090559631-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796260464000956_UECL26_MD6_FC_Midtjylland_vs_HNK_Hajduk_Split_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Midtjylland vs HNK Hajduk Split - 18 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/pDPKygd_RaSSQPzp4X14vA/master.m3u8
+
+#EXTINF:-1 tvg-id="1090559642-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796331384000956_UECL26_MD6_FC_Nordsjaelland_vs_KuPS_Kuopio_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Nordsjælland vs KuPS Kuopio - 18 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2120302/footlive1712/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797580333~acl=/*~id=db3eff263630c7ff982abb17480e64c5-1797537133113~hmac=fd6fe832e0cecbe7c2e8a08c5765376ab5a435018ec69a84afdcc31a70ad3d83
+
+#EXTINF:-1 tvg-id="1090559642-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796331384000956_UECL26_MD6_FC_Nordsjaelland_vs_KuPS_Kuopio_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Nordsjælland vs KuPS Kuopio - 18 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/5uT8FTtEQ8CSr75Rnh7fVQ/master.m3u8
+
+#EXTINF:-1 tvg-id="1090559637-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969542021199_UECL26_MD6_Twente_vs_Almaty_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Twente vs FC Kairat Almaty - 18 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2120301/footlive1712/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797580333~acl=/*~id=db3eff263630c7ff982abb17480e64c5-1797537133113~hmac=fd6fe832e0cecbe7c2e8a08c5765376ab5a435018ec69a84afdcc31a70ad3d83
+
+#EXTINF:-1 tvg-id="1090559637-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969542021199_UECL26_MD6_Twente_vs_Almaty_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Twente vs FC Kairat Almaty - 18 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/K6bUQpoZT2yoiEaS3Fkm6w/master.m3u8
+
+#EXTINF:-1 tvg-id="1090559638-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969554450439_UECL26_MD6_FKBorac_vs_RigaFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", FK Borac vs Riga FC - 18 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2120300/footlive1712/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797580333~acl=/*~id=db3eff263630c7ff982abb17480e64c5-1797537133113~hmac=fd6fe832e0cecbe7c2e8a08c5765376ab5a435018ec69a84afdcc31a70ad3d83
+
+#EXTINF:-1 tvg-id="1090559638-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969554450439_UECL26_MD6_FKBorac_vs_RigaFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", FK Borac vs Riga FC - 18 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/ny2x3upqT0C3ZqW7UEQLsQ/master.m3u8
+
+#EXTINF:-1 tvg-id="1090559632-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969509498469_UECL26_MD6_Zvezda_vs_Trabzonspor_landscape_thumb.jpg" group-title="Premium Plugx Sports", FK Crvena Zvezda vs Trabzonspor A.Ş. - 18 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2037139/footlive1712/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797580333~acl=/*~id=db3eff263630c7ff982abb17480e64c5-1797537133113~hmac=fd6fe832e0cecbe7c2e8a08c5765376ab5a435018ec69a84afdcc31a70ad3d83
+
+#EXTINF:-1 tvg-id="1090559632-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969509498469_UECL26_MD6_Zvezda_vs_Trabzonspor_landscape_thumb.jpg" group-title="Premium Plugx Sports", FK Crvena Zvezda vs Trabzonspor A.Ş. - 18 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/7Sfptw9GRbKeWQ8RrLucMQ/master.m3u8
+
+#EXTINF:-1 tvg-id="1090559641-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796327088000956_UECL26_MD6_FK_Jablonec_vs_FC_Iberia_landscape_thumb.jpg" group-title="Premium Plugx Sports", FK Jablonec vs FC Iberia - 18 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2037141/footlive1712/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797580333~acl=/*~id=db3eff263630c7ff982abb17480e64c5-1797537133113~hmac=fd6fe832e0cecbe7c2e8a08c5765376ab5a435018ec69a84afdcc31a70ad3d83
+
+#EXTINF:-1 tvg-id="1090559641-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796327088000956_UECL26_MD6_FK_Jablonec_vs_FC_Iberia_landscape_thumb.jpg" group-title="Premium Plugx Sports", FK Jablonec vs FC Iberia - 18 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/PUs1MMddTWyneCBN32ShKA/master.m3u8
+
+#EXTINF:-1 tvg-id="1090559645-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969560571039_UECL26_MD6_Zalgiris_vs_Freiburg_landscape_thumb.jpg" group-title="Premium Plugx Sports", FK Kauno Žalgiris vs SC Freiburg - 18 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2018458/footlive1712/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797580333~acl=/*~id=db3eff263630c7ff982abb17480e64c5-1797537133113~hmac=fd6fe832e0cecbe7c2e8a08c5765376ab5a435018ec69a84afdcc31a70ad3d83
+
+#EXTINF:-1 tvg-id="1090559645-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969560571039_UECL26_MD6_Zalgiris_vs_Freiburg_landscape_thumb.jpg" group-title="Premium Plugx Sports", FK Kauno Žalgiris vs SC Freiburg - 18 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/crsp3JRrRlSvHEUFEn4FPA/master.m3u8
+
+#EXTINF:-1 tvg-id="1090559633-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313070000956_UECL26_MD6_KAA_Gent_vs_SK_Brann_landscape_thumb.jpg" group-title="Premium Plugx Sports", KAA Gent vs SK Brann - 18 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2022316/footlive1712/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797580333~acl=/*~id=db3eff263630c7ff982abb17480e64c5-1797537133113~hmac=fd6fe832e0cecbe7c2e8a08c5765376ab5a435018ec69a84afdcc31a70ad3d83
+
+#EXTINF:-1 tvg-id="1090559633-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313070000956_UECL26_MD6_KAA_Gent_vs_SK_Brann_landscape_thumb.jpg" group-title="Premium Plugx Sports", KAA Gent vs SK Brann - 18 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/LA0EX6hcTYS2k4VVDy3k2A/master.m3u8
+
+#EXTINF:-1 tvg-id="1090559644-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969557002369_UECL26_MD6_Sofia_vs_Thun_landscape_thumb.jpg" group-title="Premium Plugx Sports", PFC CSKA Sofia vs FC Thun - 18 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2094587/footlive1712/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797580333~acl=/*~id=db3eff263630c7ff982abb17480e64c5-1797537133113~hmac=fd6fe832e0cecbe7c2e8a08c5765376ab5a435018ec69a84afdcc31a70ad3d83
+
+#EXTINF:-1 tvg-id="1090559644-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969557002369_UECL26_MD6_Sofia_vs_Thun_landscape_thumb.jpg" group-title="Premium Plugx Sports", PFC CSKA Sofia vs FC Thun - 18 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/Jh7uKPjJT5ew26R51u2hLg/master.m3u8
+
+#EXTINF:-1 tvg-id="1090559634-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313832000956_UECL26_MD6_Panathinaikos_FC_vs_Brighton_landscape_thumb.jpg" group-title="Premium Plugx Sports", Panathinaikos FC vs Brighton & Hove Albion - 18 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2022317/footlive1712/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797580333~acl=/*~id=db3eff263630c7ff982abb17480e64c5-1797537133113~hmac=fd6fe832e0cecbe7c2e8a08c5765376ab5a435018ec69a84afdcc31a70ad3d83
+
+#EXTINF:-1 tvg-id="1090559634-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313832000956_UECL26_MD6_Panathinaikos_FC_vs_Brighton_landscape_thumb.jpg" group-title="Premium Plugx Sports", Panathinaikos FC vs Brighton & Hove Albion - 18 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/kTYrWdWAQ4Wn0gtRO8JP6w/master.m3u8
+
+#EXTINF:-1 tvg-id="1090559628-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796257380000956_UECL26_MD6_SC_Braga_vs_KF_Egnatia_landscape_thumb.jpg" group-title="Premium Plugx Sports", SC Braga vs KF Egnatia - 18 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2022320/footlive1712/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797580333~acl=/*~id=db3eff263630c7ff982abb17480e64c5-1797537133113~hmac=fd6fe832e0cecbe7c2e8a08c5765376ab5a435018ec69a84afdcc31a70ad3d83
+
+#EXTINF:-1 tvg-id="1090559628-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796257380000956_UECL26_MD6_SC_Braga_vs_KF_Egnatia_landscape_thumb.jpg" group-title="Premium Plugx Sports", SC Braga vs KF Egnatia - 18 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/GM2o9EimTAuZCQoFKDv08Q/master.m3u8
+
+#EXTINF:-1 tvg-id="1090559640-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796321558000956_UECL26_MD6_Universitatea_Craiova_vs_FCCopenhagen_landscape_thumb.jpg" group-title="Premium Plugx Sports", Universitatea Craiova vs F.C. Copenhagen - 18 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2018457/footlive1712/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797580333~acl=/*~id=db3eff263630c7ff982abb17480e64c5-1797537133113~hmac=fd6fe832e0cecbe7c2e8a08c5765376ab5a435018ec69a84afdcc31a70ad3d83
+
+#EXTINF:-1 tvg-id="1090559640-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796321558000956_UECL26_MD6_Universitatea_Craiova_vs_FCCopenhagen_landscape_thumb.jpg" group-title="Premium Plugx Sports", Universitatea Craiova vs F.C. Copenhagen - 18 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/4J4_-svnTLaJXtLb7utedw/master.m3u8
 
