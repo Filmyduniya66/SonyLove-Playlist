@@ -2,19 +2,25 @@
 # name: Premium Plugx Sliv events
 # Powered by Premium Plugx
 # Source : PAGE-V2/2245 (dynamic tray discovery · v6.5/3.6.88)
-# Generated : 2026-12-16 20:17:24 IST
-# Token exp : 2026-12-17 08:17:17 IST
+# Generated : 2026-12-17 20:56:16 IST
+# Token exp : 2026-12-18 08:56:13 IST
 # Events    : 1 total, 0 new
 
-#EXTINF:-1 tvg-id="1090559515-hin" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [HIN]
-https://sonydaimenew.akamaized.net/hls/live/2120303/footlive1612/HIN/std_lrl-800300010.m3u8?hdnea=exp=1797475637~acl=/*~id=6c07c840c9df8ecd90ecedced7d816ed-1797432436827~hmac=17cbef8260935008cba1e74ac9ba26544a8131b435d9a5a5aa3b9f5cc199b6d1
+#EXTINF:-1 tvg-id="1090559618-hin" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bengaluru FC vs East Bengal FC - 17 Dec 2026 [HIN]
+https://sonydaimenew.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrl-800300010.m3u8?hdnea=exp=1797564373~acl=/*~id=e86747fe47260fe4a22dddc47233f665-1797521172508~hmac=70ad99eb675c822d9501ef6726d4ba91d7dd319fd30c48a2f1e5fc923f213f80
 
-#EXTINF:-1 tvg-id="1090559515-hin-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [HIN DAI]
-https://dai.google.com/ssai/event/eK4mtdNpTZODjbb_S6qZcQ/master.m3u8
+#EXTINF:-1 tvg-id="1090559618-hin-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bengaluru FC vs East Bengal FC - 17 Dec 2026 [HIN DAI]
+https://dai.google.com/ssai/event/jnpvw9goRV2lb3bMV8Z_Kw/master.m3u8
 
-#EXTINF:-1 tvg-id="1090559515-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [ENG]
-https://sonydaimenew.akamaized.net/hls/live/2120301/footlive1612/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797475637~acl=/*~id=6c07c840c9df8ecd90ecedced7d816ed-1797432436827~hmac=17cbef8260935008cba1e74ac9ba26544a8131b435d9a5a5aa3b9f5cc199b6d1
+#EXTINF:-1 tvg-id="1090559618-ben" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bengaluru FC vs East Bengal FC - 17 Dec 2026 [BEN]
+https://sonydaimenew.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrl-800300010.m3u8?hdnea=exp=1797564373~acl=/*~id=e86747fe47260fe4a22dddc47233f665-1797521172508~hmac=70ad99eb675c822d9501ef6726d4ba91d7dd319fd30c48a2f1e5fc923f213f80
 
-#EXTINF:-1 tvg-id="1090559515-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/hj50VlsLTma4DLiOkd84EA/master.m3u8
+#EXTINF:-1 tvg-id="1090559618-ben-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bengaluru FC vs East Bengal FC - 17 Dec 2026 [BEN DAI]
+https://dai.google.com/ssai/event/6P0P03P2QiezxLJz8jmyyw/master.m3u8
+
+#EXTINF:-1 tvg-id="1090559618-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bengaluru FC vs East Bengal FC - 17 Dec 2026 [ENG]
+https://sonydaimenew.akamaized.net/hls/live/2120299/Footlive1712/ENG/std_lrl-800300010.m3u8?hdnea=exp=1797564373~acl=/*~id=e86747fe47260fe4a22dddc47233f665-1797521172508~hmac=70ad99eb675c822d9501ef6726d4ba91d7dd319fd30c48a2f1e5fc923f213f80
+
+#EXTINF:-1 tvg-id="1090559618-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bengaluru FC vs East Bengal FC - 17 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/jRQlKg2DQWa70jsLHUtxGA/master.m3u8
 
