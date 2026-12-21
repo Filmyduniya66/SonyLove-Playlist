@@ -1,43 +1,31 @@
 #EXTM3U
 # name: Premium Plugx Sliv events
 # Powered by Premium Plugx
-# Generated : 2026-12-21 03:24:56 IST
-# Token exp : 2026-12-21 10:18:26 IST
-# Events    : 3 total, 0 new
+# Generated : 2026-12-21 06:21:39 IST
+# Token exp : 2026-12-21 16:18:41 IST
+# Events    : 2 total, 0 new
 
 #EXTINF:-1 tvg-id="1090560170-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd ODI - 21 Dec 2026 [ENG]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120300/Criclive2012/ENG/master.m3u8?hdnea=exp=1797828506~acl=/*~id=597489c311f57a1c0cfb7d592466db8b-1797785306679~hmac=b778f1b6a8323e40a1691c2023e30347677e16bae2b8db32450be98f1998db57
+https://liveakmt-p-md.slivcdn.com/hls/live/2120300/Criclive2012/ENG/master.m3u8?hdnea=exp=1797850121~acl=/*~id=10b6d8f153b5e13a3adfe843146ecf57-1797806920993~hmac=9917e2662cfb67072b7bfa61ab1a4ee866d1007086313520a6e31dd92517f397
 
 #EXTINF:-1 tvg-id="1090560170-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd ODI - 21 Dec 2026 [ENG DAI]
 https://dai.google.com/ssai/event/Hc2NUdUCSnKsNDd0PJvJlw/master.m3u8
 
 #EXTINF:-1 tvg-id="1090559960-hin" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [HIN]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120304/Footlive2012/HIN/master.m3u8?hdnea=exp=1797828506~acl=/*~id=597489c311f57a1c0cfb7d592466db8b-1797785306679~hmac=b778f1b6a8323e40a1691c2023e30347677e16bae2b8db32450be98f1998db57
+https://liveakmt-p-md.slivcdn.com/hls/live/2120304/Footlive2012/HIN/master.m3u8?hdnea=exp=1797850121~acl=/*~id=10b6d8f153b5e13a3adfe843146ecf57-1797806920993~hmac=9917e2662cfb67072b7bfa61ab1a4ee866d1007086313520a6e31dd92517f397
 
 #EXTINF:-1 tvg-id="1090559960-hin-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [HIN DAI]
 https://dai.google.com/ssai/event/lCPZumh6RS6mpyQCA0ZOyA/master.m3u8
 
 #EXTINF:-1 tvg-id="1090559960-mal" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [MAL]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120307/Footlive2012/MAL/master.m3u8?hdnea=exp=1797828506~acl=/*~id=597489c311f57a1c0cfb7d592466db8b-1797785306679~hmac=b778f1b6a8323e40a1691c2023e30347677e16bae2b8db32450be98f1998db57
+https://liveakmt-p-md.slivcdn.com/hls/live/2120307/Footlive2012/MAL/master.m3u8?hdnea=exp=1797850121~acl=/*~id=10b6d8f153b5e13a3adfe843146ecf57-1797806920993~hmac=9917e2662cfb67072b7bfa61ab1a4ee866d1007086313520a6e31dd92517f397
 
 #EXTINF:-1 tvg-id="1090559960-mal-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [MAL DAI]
 https://dai.google.com/ssai/event/7KhHqtvHRv-K5sWcICQjGw/master.m3u8
 
 #EXTINF:-1 tvg-id="1090559960-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [ENG]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120306/Footlive2012/ENG/master.m3u8?hdnea=exp=1797828506~acl=/*~id=597489c311f57a1c0cfb7d592466db8b-1797785306679~hmac=b778f1b6a8323e40a1691c2023e30347677e16bae2b8db32450be98f1998db57
+https://liveakmt-p-md.slivcdn.com/hls/live/2120306/Footlive2012/ENG/master.m3u8?hdnea=exp=1797850121~acl=/*~id=10b6d8f153b5e13a3adfe843146ecf57-1797806920993~hmac=9917e2662cfb67072b7bfa61ab1a4ee866d1007086313520a6e31dd92517f397
 
 #EXTINF:-1 tvg-id="1090559960-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [ENG DAI]
 https://dai.google.com/ssai/event/R2KcKOOZR5WUO-4rur6G6Q/master.m3u8
-
-#EXTINF:-1 tvg-id="1090559930-hin" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [HIN]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120301/Footlive2012/HIN/master.m3u8?hdnea=exp=1797828506~acl=/*~id=597489c311f57a1c0cfb7d592466db8b-1797785306679~hmac=b778f1b6a8323e40a1691c2023e30347677e16bae2b8db32450be98f1998db57
-
-#EXTINF:-1 tvg-id="1090559930-hin-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [HIN DAI]
-https://dai.google.com/ssai/event/eK4mtdNpTZODjbb_S6qZcQ/master.m3u8
-
-#EXTINF:-1 tvg-id="1090559930-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [ENG]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120303/Footlive2012/ENG/master.m3u8?hdnea=exp=1797828506~acl=/*~id=597489c311f57a1c0cfb7d592466db8b-1797785306679~hmac=b778f1b6a8323e40a1691c2023e30347677e16bae2b8db32450be98f1998db57
-
-#EXTINF:-1 tvg-id="1090559930-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/HbYHMQi6RayDq1OFZ_-O-Q/master.m3u8
 
