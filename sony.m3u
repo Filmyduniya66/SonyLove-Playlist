@@ -1,31 +1,13 @@
 #EXTM3U
 # name: Premium Plugx Sliv events
 # Powered by Premium Plugx
-# Generated : 2026-12-21 06:21:39 IST
-# Token exp : 2026-12-21 16:18:41 IST
-# Events    : 2 total, 0 new
+# Generated : 2026-12-21 11:59:59 IST
+# Token exp : 2026-12-21 22:18:42 IST
+# Events    : 1 total, 0 new
 
 #EXTINF:-1 tvg-id="1090560170-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd ODI - 21 Dec 2026 [ENG]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120300/Criclive2012/ENG/master.m3u8?hdnea=exp=1797850121~acl=/*~id=10b6d8f153b5e13a3adfe843146ecf57-1797806920993~hmac=9917e2662cfb67072b7bfa61ab1a4ee866d1007086313520a6e31dd92517f397
+https://liveakmt-p-md.slivcdn.com/hls/live/2120300/Criclive2012/ENG/master.m3u8?hdnea=exp=1797871722~acl=/*~id=c62432a97c3a3de97ba80ea9d6c71881-1797828522527~hmac=21c334e1911d2ada87b8a0d78184e12f3366141a8282e8af051f77d9af88a665
 
 #EXTINF:-1 tvg-id="1090560170-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", 2nd ODI - 21 Dec 2026 [ENG DAI]
 https://dai.google.com/ssai/event/Hc2NUdUCSnKsNDd0PJvJlw/master.m3u8
-
-#EXTINF:-1 tvg-id="1090559960-hin" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [HIN]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120304/Footlive2012/HIN/master.m3u8?hdnea=exp=1797850121~acl=/*~id=10b6d8f153b5e13a3adfe843146ecf57-1797806920993~hmac=9917e2662cfb67072b7bfa61ab1a4ee866d1007086313520a6e31dd92517f397
-
-#EXTINF:-1 tvg-id="1090559960-hin-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [HIN DAI]
-https://dai.google.com/ssai/event/lCPZumh6RS6mpyQCA0ZOyA/master.m3u8
-
-#EXTINF:-1 tvg-id="1090559960-mal" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [MAL]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120307/Footlive2012/MAL/master.m3u8?hdnea=exp=1797850121~acl=/*~id=10b6d8f153b5e13a3adfe843146ecf57-1797806920993~hmac=9917e2662cfb67072b7bfa61ab1a4ee866d1007086313520a6e31dd92517f397
-
-#EXTINF:-1 tvg-id="1090559960-mal-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [MAL DAI]
-https://dai.google.com/ssai/event/7KhHqtvHRv-K5sWcICQjGw/master.m3u8
-
-#EXTINF:-1 tvg-id="1090559960-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [ENG]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120306/Footlive2012/ENG/master.m3u8?hdnea=exp=1797850121~acl=/*~id=10b6d8f153b5e13a3adfe843146ecf57-1797806920993~hmac=9917e2662cfb67072b7bfa61ab1a4ee866d1007086313520a6e31dd92517f397
-
-#EXTINF:-1 tvg-id="1090559960-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/R2KcKOOZR5WUO-4rur6G6Q/master.m3u8
 
