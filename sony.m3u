@@ -1,19 +1,19 @@
 #EXTM3U
 # name: Premium Plugx Sliv events
 # Powered by Premium Plugx
-# Generated : 2026-12-22 04:23:21 IST
-# Token exp : 2026-12-22 11:49:38 IST
+# Generated : 2026-12-22 16:14:06 IST
+# Token exp : 2026-12-23 03:48:42 IST
 # Events    : 1 total, 0 new
 
-#EXTINF:-1 tvg-id="1090560172-hin" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg" group-title="Premium Plugx Sports", Mumbai City FC vs Inter Kashi - 21 Dec 2026 [HIN]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120308/footlive2112/HIN/master.m3u8?hdnea=exp=1797920378~acl=/*~id=8a8b5cb0135188ce82b9384e671129e5-1797877178754~hmac=50cc6018af4ecb691c442c0c0c11e2b839729c6d4b463ad16dbc9ba263d03479
+#EXTINF:-1 tvg-id="1090560295-hin" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bengaluru FC vs Punjab FC - 22 Dec 2026 [HIN]
+https://liveakmt-p-md.slivcdn.com/hls/live/2120301/footlive2212/HIN/master.m3u8?hdnea=exp=1797977922~acl=/*~id=f5189e1b59a39a737b4ccb23aa093392-1797934722041~hmac=fd9d551fdf8137c3fec80ecf75a4ec324ebf01502fededb1df5b5f51d93b3bf7
 
-#EXTINF:-1 tvg-id="1090560172-hin-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg" group-title="Premium Plugx Sports", Mumbai City FC vs Inter Kashi - 21 Dec 2026 [HIN DAI]
-https://dai.google.com/ssai/event/lCPeNz0CSL6iH5VTP5pRYQ/master.m3u8
+#EXTINF:-1 tvg-id="1090560295-hin-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bengaluru FC vs Punjab FC - 22 Dec 2026 [HIN DAI]
+https://dai.google.com/ssai/event/V1tapABJTSOCEfSvJXTwNQ/master.m3u8
 
-#EXTINF:-1 tvg-id="1090560172-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg" group-title="Premium Plugx Sports", Mumbai City FC vs Inter Kashi - 21 Dec 2026 [ENG]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120302/footlive2112/ENG/master.m3u8?hdnea=exp=1797920378~acl=/*~id=8a8b5cb0135188ce82b9384e671129e5-1797877178754~hmac=50cc6018af4ecb691c442c0c0c11e2b839729c6d4b463ad16dbc9ba263d03479
+#EXTINF:-1 tvg-id="1090560295-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bengaluru FC vs Punjab FC - 22 Dec 2026 [ENG]
+https://liveakmt-p-md.slivcdn.com/hls/live/2120299/footlive2212/ENG/master.m3u8?hdnea=exp=1797977922~acl=/*~id=f5189e1b59a39a737b4ccb23aa093392-1797934722041~hmac=fd9d551fdf8137c3fec80ecf75a4ec324ebf01502fededb1df5b5f51d93b3bf7
 
-#EXTINF:-1 tvg-id="1090560172-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg" group-title="Premium Plugx Sports", Mumbai City FC vs Inter Kashi - 21 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/qjAy88CkTW-qdRQ2sHQhaA/master.m3u8
+#EXTINF:-1 tvg-id="1090560295-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg" group-title="Premium Plugx Sports", Bengaluru FC vs Punjab FC - 22 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/ahLdkaRoSWavrsFLPU8THA/master.m3u8
 
