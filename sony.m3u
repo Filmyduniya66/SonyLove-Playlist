@@ -1,25 +1,13 @@
 #EXTM3U
 # name: Premium Plugx Sliv events
 # Powered by Premium Plugx
-# Generated : 2026-12-22 23:12:43 IST
-# Token exp : 2026-12-23 09:05:39 IST
+# Generated : 2026-12-23 03:58:53 IST
+# Token exp : 2026-12-23 13:34:14 IST
 # Events    : 1 total, 0 new
 
-#EXTINF:-1 tvg-id="1090560371-hin" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Goa vs Mohun Bagan Super Giant - 22 Dec 2026 [HIN]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120304/footlive2212/HIN/master.m3u8?hdnea=exp=1797996939~acl=/*~id=da06e69e82307921824dceb58c006f63-1797953738978~hmac=bd0166946af44ba832e5cd45d6acdc4dcc7c9cffad5bf9d10dd28aa07dc390d6
+#EXTINF:-1 tvg-id="1090560452-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", 3rd ODI - 23 Dec 2026 [ENG]
+https://liveakmt-p-md.slivcdn.com/hls/live/2120307/criclive2212/ENG/master.m3u8?hdnea=exp=1798013054~acl=/*~id=3a918b07fa707beea6e43dd9e1e31ccd-1797969854143~hmac=4fce17fd442c492063c9b07eaad952976fc15aa496b975e5de09fa3540193b68
 
-#EXTINF:-1 tvg-id="1090560371-hin-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Goa vs Mohun Bagan Super Giant - 22 Dec 2026 [HIN DAI]
-https://dai.google.com/ssai/event/XypKP_cqTZ2iMTeYNYO1oA/master.m3u8
-
-#EXTINF:-1 tvg-id="1090560371-ben" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Goa vs Mohun Bagan Super Giant - 22 Dec 2026 [BEN]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120306/footlive2212/BEN/master.m3u8?hdnea=exp=1797996939~acl=/*~id=da06e69e82307921824dceb58c006f63-1797953738978~hmac=bd0166946af44ba832e5cd45d6acdc4dcc7c9cffad5bf9d10dd28aa07dc390d6
-
-#EXTINF:-1 tvg-id="1090560371-ben-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Goa vs Mohun Bagan Super Giant - 22 Dec 2026 [BEN DAI]
-https://dai.google.com/ssai/event/HO3Ytbq9QKmX1Fj7BoBH4A/master.m3u8
-
-#EXTINF:-1 tvg-id="1090560371-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Goa vs Mohun Bagan Super Giant - 22 Dec 2026 [ENG]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120303/footlive2212/ENG/master.m3u8?hdnea=exp=1797996939~acl=/*~id=da06e69e82307921824dceb58c006f63-1797953738978~hmac=bd0166946af44ba832e5cd45d6acdc4dcc7c9cffad5bf9d10dd28aa07dc390d6
-
-#EXTINF:-1 tvg-id="1090560371-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318935035168_ISL26_FCGoa_vs_MohunBaganSG_landscape_thumb.jpg" group-title="Premium Plugx Sports", FC Goa vs Mohun Bagan Super Giant - 22 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/jrKIOZsGTju4MxXaWpgU3w/master.m3u8
+#EXTINF:-1 tvg-id="1090560452-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", 3rd ODI - 23 Dec 2026 [ENG DAI]
+https://dai.google.com/ssai/event/jOHc0xjyQUWiTpMoswilcg/master.m3u8
 
