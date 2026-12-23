@@ -1,12 +1,12 @@
 #EXTM3U
 # name: Premium Plugx Sliv events
 # Powered by Premium Plugx
-# Generated : 2026-12-23 03:58:53 IST
-# Token exp : 2026-12-23 13:34:14 IST
+# Generated : 2026-12-23 08:16:11 IST
+# Token exp : 2026-12-23 19:34:19 IST
 # Events    : 1 total, 0 new
 
 #EXTINF:-1 tvg-id="1090560452-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", 3rd ODI - 23 Dec 2026 [ENG]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120307/criclive2212/ENG/master.m3u8?hdnea=exp=1798013054~acl=/*~id=3a918b07fa707beea6e43dd9e1e31ccd-1797969854143~hmac=4fce17fd442c492063c9b07eaad952976fc15aa496b975e5de09fa3540193b68
+https://liveakmt-p-md.slivcdn.com/hls/live/2120307/criclive2212/ENG/master.m3u8?hdnea=exp=1798034659~acl=/*~id=13c1546e1b2f8d082506eb3cbe20616c-1797991458969~hmac=0d70d3520de275ee7799c80c3360a88bcaaed54dd185d9235daa2bafe7a91a22
 
 #EXTINF:-1 tvg-id="1090560452-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", 3rd ODI - 23 Dec 2026 [ENG DAI]
 https://dai.google.com/ssai/event/jOHc0xjyQUWiTpMoswilcg/master.m3u8
