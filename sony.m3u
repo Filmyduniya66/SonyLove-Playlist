@@ -1,13 +1,13 @@
 #EXTM3U
 # name: Premium Plugx Sliv events
 # Powered by Premium Plugx
-# Generated : 2026-12-23 08:16:11 IST
-# Token exp : 2026-12-23 19:34:19 IST
+# Generated : 2026-12-27 05:22:46 IST
+# Token exp : 2026-12-27 11:29:02 IST
 # Events    : 1 total, 0 new
 
-#EXTINF:-1 tvg-id="1090560452-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", 3rd ODI - 23 Dec 2026 [ENG]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120307/criclive2212/ENG/master.m3u8?hdnea=exp=1798034659~acl=/*~id=13c1546e1b2f8d082506eb3cbe20616c-1797991458969~hmac=0d70d3520de275ee7799c80c3360a88bcaaed54dd185d9235daa2bafe7a91a22
+#EXTINF:-1 tvg-id="1090560657-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031470/1798210004275336_super_smash_AucklandAces_v_NorthernBrave_womens_landscape_thumb.jpg" group-title="Premium Plugx Sports", Auckland Hearts vs Northern Brave - 27 Dec 2026  [ENG]
+https://liveakmt-p-md.slivcdn.com/hls/live/2120299/Criclive2612/ENG/master.m3u8?hdnea=exp=1798351142~acl=/*~id=9f3fdfe716cffc072133cc98bc188e8b-1798307941582~hmac=674320413a06046796b5ce92d451b603e96e84cee2f112ee3ad32e69ac047791
 
-#EXTINF:-1 tvg-id="1090560452-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", 3rd ODI - 23 Dec 2026 [ENG DAI]
-https://dai.google.com/ssai/event/jOHc0xjyQUWiTpMoswilcg/master.m3u8
+#EXTINF:-1 tvg-id="1090560657-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031470/1798210004275336_super_smash_AucklandAces_v_NorthernBrave_womens_landscape_thumb.jpg" group-title="Premium Plugx Sports", Auckland Hearts vs Northern Brave - 27 Dec 2026  [ENG DAI]
+https://dai.google.com/ssai/event/jRQlKg2DQWa70jsLHUtxGA/master.m3u8
 
