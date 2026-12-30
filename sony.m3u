@@ -1,19 +1,13 @@
 #EXTM3U
 # name: Premium Plugx Sliv events
 # Powered by Premium Plugx
-# Generated : 2026-12-27 08:25:41 IST
-# Token exp : 2026-12-27 17:29:11 IST
-# Events    : 2 total, 0 new
+# Generated : 2026-12-30 08:24:47 IST
+# Token exp : 2026-12-30 19:26:51 IST
+# Events    : 1 total, 0 new
 
-#EXTINF:-1 tvg-id="1090560658-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031469/1798206878860934_super_smash_AucklandAces_v_NorthernBrave_landscape_thumb.jpg" group-title="Premium Plugx Sports", Auckland Aces vs Northern Brave - 27 Dec 2026  [ENG]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120300/Criclive2712/ENG/master.m3u8?hdnea=exp=1798372751~acl=/*~id=9241a18bbef9755eb7d7e19b4ffd494c-1798329551415~hmac=02034e1858f4985900db2db5aa41351e020024b474f740aacd39ecb1c527f59f
+#EXTINF:-1 tvg-id="1090560780-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031486/1798284293776871_SuperSmash_Womens_Northern_Brave_vs_Central_Hinds_landscape_thumb.jpg" group-title="Premium Plugx Sports", Northern Brave vs Central Hinds - 30 Dec 2026  [ENG]
+https://liveakmt-p-md.slivcdn.com/hls/live/2120299/Criclive2912/ENG/master.m3u8?hdnea=exp=1798639011~acl=/*~id=373c4171e50e7aad241ce526da9352ae-1798595810696~hmac=a256cb00fc1fad61ee4a3ce676dc09c0ea8f91228d07124ff42c6dac3c164cf3
 
-#EXTINF:-1 tvg-id="1090560658-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031469/1798206878860934_super_smash_AucklandAces_v_NorthernBrave_landscape_thumb.jpg" group-title="Premium Plugx Sports", Auckland Aces vs Northern Brave - 27 Dec 2026  [ENG DAI]
-https://dai.google.com/ssai/event/TsEkcIl3QKG8ofuBX8upnQ/master.m3u8
-
-#EXTINF:-1 tvg-id="1090560657-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031470/1798210004275336_super_smash_AucklandAces_v_NorthernBrave_womens_landscape_thumb.jpg" group-title="Premium Plugx Sports", Auckland Hearts vs Northern Brave - 27 Dec 2026  [ENG]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120299/Criclive2612/ENG/master.m3u8?hdnea=exp=1798372751~acl=/*~id=9241a18bbef9755eb7d7e19b4ffd494c-1798329551415~hmac=02034e1858f4985900db2db5aa41351e020024b474f740aacd39ecb1c527f59f
-
-#EXTINF:-1 tvg-id="1090560657-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031470/1798210004275336_super_smash_AucklandAces_v_NorthernBrave_womens_landscape_thumb.jpg" group-title="Premium Plugx Sports", Auckland Hearts vs Northern Brave - 27 Dec 2026  [ENG DAI]
-https://dai.google.com/ssai/event/jRQlKg2DQWa70jsLHUtxGA/master.m3u8
+#EXTINF:-1 tvg-id="1090560780-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031486/1798284293776871_SuperSmash_Womens_Northern_Brave_vs_Central_Hinds_landscape_thumb.jpg" group-title="Premium Plugx Sports", Northern Brave vs Central Hinds - 30 Dec 2026  [ENG DAI]
+https://dai.google.com/ssai/event/_wNibTTjRKGbTJkQbT7_mQ/master.m3u8
 
