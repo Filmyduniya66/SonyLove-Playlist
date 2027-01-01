@@ -1,13 +1,13 @@
 #EXTM3U
 # name: Premium Plugx Sliv events
 # Powered by Premium Plugx
-# Generated : 2026-12-30 08:24:47 IST
-# Token exp : 2026-12-30 19:26:51 IST
+# Generated : 2027-01-01 10:45:58 IST
+# Token exp : 2027-01-01 19:22:20 IST
 # Events    : 1 total, 0 new
 
-#EXTINF:-1 tvg-id="1090560780-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031486/1798284293776871_SuperSmash_Womens_Northern_Brave_vs_Central_Hinds_landscape_thumb.jpg" group-title="Premium Plugx Sports", Northern Brave vs Central Hinds - 30 Dec 2026  [ENG]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120299/Criclive2912/ENG/master.m3u8?hdnea=exp=1798639011~acl=/*~id=373c4171e50e7aad241ce526da9352ae-1798595810696~hmac=a256cb00fc1fad61ee4a3ce676dc09c0ea8f91228d07124ff42c6dac3c164cf3
+#EXTINF:-1 tvg-id="1090561235-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" group-title="Premium Plugx Sports", Day 1 - 1 Jan 2027 [ENG]
+https://liveakmt-p-md.slivcdn.com/hls/live/2120299/Tennis_U0101/ENG/master.m3u8?hdnea=exp=1798811540~acl=/*~id=98a50fa3597fc0cb2f26608fc8a1838a-1798768340399~hmac=0377892dcee7770d46f6e4ac5648a1436197624488c72c427bd2c09a4c68cff2
 
-#EXTINF:-1 tvg-id="1090560780-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031486/1798284293776871_SuperSmash_Womens_Northern_Brave_vs_Central_Hinds_landscape_thumb.jpg" group-title="Premium Plugx Sports", Northern Brave vs Central Hinds - 30 Dec 2026  [ENG DAI]
+#EXTINF:-1 tvg-id="1090561235-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" group-title="Premium Plugx Sports", Day 1 - 1 Jan 2027 [ENG DAI]
 https://dai.google.com/ssai/event/_wNibTTjRKGbTJkQbT7_mQ/master.m3u8
 
