@@ -1,12 +1,12 @@
 #EXTM3U
 # name: Premium Plugx Sliv events
 # Powered by Premium Plugx
-# Generated : 2027-01-02 07:24:35 IST
-# Token exp : 2027-01-02 19:22:37 IST
+# Generated : 2027-01-02 14:10:55 IST
+# Token exp : 2027-01-02 22:57:09 IST
 # Events    : 1 total, 0 new
 
 #EXTINF:-1 tvg-id="1090561236-eng" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031654/1798708831331811_United_Cup_2027_day2_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Day 2 - 2 Jan 2027 [ENG]
-https://liveakmt-p-md.slivcdn.com/hls/live/2120300/Tennis_U0101/ENG/master.m3u8?hdnea=exp=1798897957~acl=/*~id=2e86ecaa2011024ced776d6652a3a584-1798854757097~hmac=29ac78daedd5e55e7652e071716d787c15cb3289b07d67fe2be70252bb4e9eaa
+https://liveakmt-p-md.slivcdn.com/hls/live/2120300/Tennis_U0101/ENG/master.m3u8?hdnea=exp=1798910829~acl=/*~id=d8e284c87e089852853146fda5e32b91-1798867628892~hmac=230070002443ceb3bf5acb275da835de5c7aa861e3aac6c37730600b523b8cae
 
 #EXTINF:-1 tvg-id="1090561236-eng-dai" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031654/1798708831331811_United_Cup_2027_day2_live_landscape_thumb.jpg" group-title="Premium Plugx Sports", Day 2 - 2 Jan 2027 [ENG DAI]
 https://dai.google.com/ssai/event/2gc_trPRQpSxZgf5I2noFQ/master.m3u8
